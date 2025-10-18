@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Site ⚡</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background"></div>
+
+  <div class="container">
+    <h1>🌐 Futuristic Weather Site</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="error" id="error"></div>
+    <div class="loading" id="loading">Retrieving weather data...</div>
+
+    <div class="weather-info" id="weatherInfo">
+      <div class="city-header">
+        <h2 id="cityName"></h2>
+        <div class="coords">(<span id="lat"></span>, <span id="lon"></span>)</div>
+      </div>
+
+      <div class="description">
+        <img id="weatherIcon" alt="Weather icon" />
+        <span id="descriptionText"></span>
+      </div>
+
+      <div class="temp-section">
+        <div class="temperature" id="temp"></div>
+        <div class="feels-like">Feels like <span id="feelsLike"></span></div>
+        <div class="minmax">
+          <span>Min: <span id="tempMin"></span></span> |
+          <span>Max: <span id="tempMax"></span></span>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-card"><b>Humidity</b><div id="humidity"></div></div>
+        <div class="detail-card"><b>Pressure</b><div id="pressure"></div></div>
+        <div class="detail-card"><b>Wind Speed</b><div id="windSpeed"></div></div>
+        <div class="detail-card"><b>Wind Direction</b><div id="windDir"></div></div>
+        <div class="detail-card"><b>Wind Gusts</b><div id="windGust"></div></div>
+        <div class="detail-card"><b>Clouds</b><div id="clouds"></div></div>
+        <div class="detail-card"><b>Visibility</b><div id="visibility"></div></div>
+        <div class="detail-card"><b>Sunrise</b><div id="sunrise"></div></div>
+        <div class="detail-card"><b>Sunset</b><div id="sunset"></div></div>
+      </div>
+
+      <h3 class="forecast-title">Next 5 Days Forecast</h3>
+      <div class="forecast" id="forecast"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
